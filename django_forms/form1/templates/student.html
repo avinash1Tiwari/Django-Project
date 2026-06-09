@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Student Form
+{% endblock %}
+
+{% block content %}
+
+<h1>Student Registration Form</h1>
+
+<br>
+
+<form method="POST" enctype="multipart/form-data">
+
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit">
+        Submit
+    </button>
+
+</form>
+
+{% endblock %}

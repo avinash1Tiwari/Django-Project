@@ -1,0 +1,145 @@
+Django Interview Questions
+Django Basics
+What is Django?
+Why Django is called a “batteries included” framework?
+Explain Django architecture.
+Difference between Django and Flask.
+What are Django apps?
+Explain Django project structure.
+What is manage.py?
+What is settings.py?
+What is urls.py?
+What is WSGI/ASGI?
+Django Models
+What is a model in Django?
+What are migrations?
+Difference between makemigrations and migrate?
+What is ORM?
+Advantages of Django ORM?
+Difference between CharField and TextField?
+What is ForeignKey?
+Difference between OneToOneField and ForeignKey?
+What is ManyToManyField?
+What is related_name?
+What is on_delete=models.CASCADE?
+Explain model relationships.
+What are QuerySets?
+Difference between get() and filter()?
+What is aggregation in Django ORM?
+What is annotation?
+What is select_related and prefetch_related?
+How to optimize database queries in Django?
+Django Views & URLs
+What are views in Django?
+Difference between function-based views and class-based views?
+Advantages of class-based views?
+What is URL routing?
+What is the purpose of path()?
+Difference between render() and redirect()?
+What is reverse URL lookup?
+What are generic views?
+What is middleware in Django?
+How request-response cycle works in Django?
+Django Templates
+What is Django Template Language (DTL)?
+How template inheritance works?
+What are template tags?
+Difference between include and extends?
+What are static files in Django?
+How to handle CSS and JS files?
+Django Forms
+What are Django forms?
+Difference between Form and ModelForm?
+What is form validation?
+Explain clean methods in forms.
+What is CSRF token?
+Why CSRF protection is important?
+Django Authentication & Security
+How authentication works in Django?
+Difference between authentication and authorization?
+What is Django session framework?
+What are cookies and sessions?
+How password hashing works in Django?
+What is Django admin?
+How to create custom user model?
+Security features in Django?
+What is SQL Injection?
+How Django prevents SQL Injection?
+Django REST Framework (Very Important)
+DRF Basics
+What is Django REST Framework?
+Difference between APIView and ViewSet?
+What are serializers?
+Difference between Serializer and ModelSerializer?
+What is validated_data?
+What are permissions in DRF?
+What is token authentication?
+Difference between JWT and Token Authentication?
+What are pagination and filtering?
+What is throttling?
+API Questions
+Difference between PUT and PATCH?
+Difference between GET and POST?
+What are HTTP status codes?
+Explain RESTful APIs.
+What is idempotency?
+What is CORS?
+How to secure APIs?
+How to upload files using DRF?
+What is API versioning?
+How to test APIs?
+
+
+
+
+
+
+
+
+------------------------
+1. Rollback-migration : python manage.py migrate <app_name> <version>
+               ex :  python manage.py migrate employee 001
+               
+               
+2. To rollback all migrations/remove tables created of an app(inside the project)
+		python manage.py migrate <app_name> zero  
+
+3. To show all the migrations : python manage.py showmigrations		             
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
